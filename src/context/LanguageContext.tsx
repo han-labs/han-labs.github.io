@@ -61,13 +61,23 @@ const translations: Record<string, Record<Language, string>> = {
   // Contact Section
   'contact.eyebrow': { en: 'Get in Touch', vi: 'Liên hệ' },
   'contact.title': { en: 'Let’s build something meaningful.', vi: 'Hãy cùng nhau xây dựng những giá trị ý nghĩa.' },
-  'contact.desc': { 
-    en: 'I’m open to AI software engineering opportunities, academic exchange, and research collaboration in NLP, Generative Information Retrieval, and Trustable AI.',
-    vi: 'Tôi sẵn sàng với các cơ hội phát triển phần mềm AI, trao đổi học thuật và hợp tác nghiên cứu về NLP, truy hồi thông tin tạo sinh và AI đáng tin cậy.'
+  'contact.desc': {
+    en: 'I’m open to AI & software engineering opportunities (LLM, RAG, and multi-agent systems), academic exchange, and research collaboration in Generative Information Retrieval and Trustable AI.',
+    vi: 'Tôi sẵn sàng với các cơ hội kỹ sư AI & phần mềm (hệ thống LLM, RAG và multi-agent), trao đổi học thuật và hợp tác nghiên cứu về truy hồi thông tin tạo sinh và AI đáng tin cậy.',
   },
   'contact.location': { en: 'Location', vi: 'Địa điểm' },
   'contact.email': { en: 'Email', vi: 'Email' },
   'contact.eduemail': { en: 'Education email', vi: 'Email trường' },
+
+  // Resume Picker Modal
+  'resume.eyebrow': { en: 'Resume', vi: 'Hồ sơ năng lực' },
+  'resume.title': { en: 'Choose a CV version', vi: 'Chọn phiên bản CV' },
+  'resume.subtitle': {
+    en: 'Select the resume tailored to AI engineering or academic research. Each opens as a PDF in a new tab.',
+    vi: 'Chọn phiên bản CV phù hợp với vị trí kỹ sư AI hoặc nghiên cứu học thuật. Mỗi tệp PDF sẽ mở trong tab mới.',
+  },
+  'resume.open': { en: 'Open PDF', vi: 'Mở PDF' },
+  'resume.close': { en: 'Close resume selector', vi: 'Đóng hộp chọn CV' },
 
   // Project cards
   'project.livedemo': { en: 'Live Demo', vi: 'Xem chạy thử' },

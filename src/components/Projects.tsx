@@ -81,7 +81,7 @@ export function Projects() {
               <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-ink bg-cream">
                 {project.image ? (
                   <img
-                    className={`h-full w-full ${project.imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
+                    className={`h-full w-full ${project.imageFit === 'contain' ? 'object-contain' : 'object-cover'} ${project.imagePosition === 'top' ? 'object-top' : 'object-center'}`}
                     src={project.image}
                     loading="lazy"
                     alt={`${project.name} project preview`}
@@ -195,7 +195,7 @@ export function Projects() {
                 <img
                   src={activeProject.image}
                   alt={`${activeProject.name} project preview`}
-                  className={`h-full w-full ${activeProject.imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
+                  className={`h-full w-full ${activeProject.imageFit === 'contain' ? 'object-contain' : 'object-cover'} ${activeProject.imagePosition === 'top' ? 'object-top' : 'object-center'}`}
                 />
               ) : (
                 <div className="flex h-full items-center justify-center bg-[linear-gradient(135deg,var(--color-cream),var(--color-yellow-pop))] p-8">

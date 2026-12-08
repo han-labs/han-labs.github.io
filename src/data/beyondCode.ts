@@ -247,7 +247,7 @@ const journeyArticles: JourneyArticle[] = [
           heading: 'Continuing With Vietnamese NLP',
           paragraphs: [
             'From May to September 2026, I worked on “EmoViS: Emoji-Augmented ViSoBERT for Fine-Grained Multi-Label Emotion Recognition in Vietnamese Social Media Text.” I reviewed related work, reproduced and evaluated the ViSoBERT baseline using PyTorch and Hugging Face Transformers on Google Colab, and supported data preparation and annotation.',
-            'I co-authored the paper and served as a co-presenter. The paper was accepted at the International Conference on Autonomous Machine Intelligence (AMI 2026), and the project reached the semifinals of the 28th Euréka Student Research Award. This experience strengthened my ability to connect research questions with experiments, evidence, and clear technical writing.',
+            'I co-authored the paper and served as a co-presenter. The paper was accepted at the International Conference on Autonomous Machine Intelligence (AMI 2027), and the project reached the semifinals of the 28th Euréka Student Research Award. This experience strengthened my ability to connect research questions with experiments, evidence, and clear technical writing.',
           ],
         },
         {
@@ -293,7 +293,7 @@ const journeyArticles: JourneyArticle[] = [
           heading: 'Tiếp tục với NLP tiếng Việt',
           paragraphs: [
             'Từ tháng 5 đến tháng 9/2026, tôi tham gia đề tài “EmoViS: Emoji-Augmented ViSoBERT for Fine-Grained Multi-Label Emotion Recognition in Vietnamese Social Media Text”. Tôi tổng quan các công trình liên quan, tái lập và đánh giá baseline ViSoBERT bằng PyTorch và Hugging Face Transformers trên Google Colab, đồng thời hỗ trợ chuẩn bị và gán nhãn dữ liệu.',
-            'Tôi đồng tác giả bài báo và cùng trình bày kết quả. Bài báo được chấp nhận tại International Conference on Autonomous Machine Intelligence (AMI 2026), đồng thời đề tài vào bán kết Giải thưởng Sinh viên Nghiên cứu Khoa học Euréka lần thứ 28. Trải nghiệm này giúp tôi kết nối câu hỏi nghiên cứu với thử nghiệm, minh chứng và cách diễn đạt kỹ thuật rõ ràng.',
+            'Tôi đồng tác giả bài báo và cùng trình bày kết quả. Bài báo được chấp nhận tại International Conference on Autonomous Machine Intelligence (AMI 2027), đồng thời đề tài vào bán kết Giải thưởng Sinh viên Nghiên cứu Khoa học Euréka lần thứ 28. Trải nghiệm này giúp tôi kết nối câu hỏi nghiên cứu với thử nghiệm, minh chứng và cách diễn đạt kỹ thuật rõ ràng.',
           ],
         },
         {

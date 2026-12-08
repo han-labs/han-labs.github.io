@@ -79,17 +79,17 @@ export const achievements = [
       },
       {
         en: {
-          title: 'EmoViS · AMI 2026',
+          title: 'EmoViS · AMI 2027',
           description: 'Paper accepted · Euréka semifinalist.',
         },
         vi: {
-          title: 'EmoViS · AMI 2026',
+          title: 'EmoViS · AMI 2027',
           description: 'Bài báo được chấp nhận · Bán kết Euréka.',
         },
       },
       {
-        en: { title: 'Eduz · Software Engineer Intern', description: 'Since August · RAG, agents & guardrails.' },
-        vi: { title: 'Eduz · Software Engineer Intern', description: 'Từ tháng 8 · RAG, agent & guardrails.' },
+        en: { title: 'Eduz · AI Software Engineer Intern', description: 'Aug–Nov 2026 · Corbenix & JobVibe.' },
+        vi: { title: 'Eduz · AI Software Engineer Intern', description: '08–11/2026 · Corbenix & JobVibe.' },
       },
       {
         en: { title: '9th Chien Hsing scholarship', description: 'Academic achievement & research contributions.' },

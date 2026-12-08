@@ -1,26 +1,31 @@
 export const skills = [
   {
-    group: 'Languages',
-    items: ['Python', 'Java'],
+    group: 'Backend & Languages',
+    items: ['Python', 'FastAPI', 'REST APIs', 'Java', 'Spring Boot'],
   },
   {
-    group: 'ML/DL & NLP',
-    items: ['PyTorch', 'Hugging Face Transformers', 'NLP', 'Multi-label classification', 'Model evaluation'],
+    group: 'AI / LLM & Agents',
+    items: [
+      'RAG',
+      'Embeddings',
+      'Vector Search',
+      'AI Agents',
+      'LangGraph',
+      'LLM APIs',
+      'Prompt Engineering',
+      'Guardrails',
+    ],
   },
   {
-    group: 'LLM & Information Retrieval',
-    items: ['RAG', 'Embeddings', 'Vector retrieval', 'LLM Agents', 'Guardrails'],
+    group: 'ML / DL & NLP',
+    items: ['PyTorch', 'Hugging Face Transformers', 'NLP', 'LLM & Model Evaluation'],
   },
   {
-    group: 'Tools & Practices',
-    items: ['Git', 'GitHub', 'Docker Compose', 'Google Colab'],
-  },
-  {
-    group: 'Software Development',
-    items: ['Spring Boot', 'RESTful APIs', 'React', 'PostgreSQL', 'pgvector'],
+    group: 'Database & Tools',
+    items: ['PostgreSQL', 'pgvector', 'Docker', 'Git / GitHub'],
   },
   {
     group: 'Spoken Languages',
-    items: ['Vietnamese · Native', 'English · TOEIC 785/990', 'Japanese · Basic'],
+    items: ['English · TOEIC 785/990', 'Vietnamese · Native'],
   },
 ];
